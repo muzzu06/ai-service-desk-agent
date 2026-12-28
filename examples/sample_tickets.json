@@ -1,0 +1,77 @@
+{
+  "note": "Fictional sample tickets written for this portfolio project. No real employer, customer, or user data.",
+  "tickets": [
+    {
+      "ticket_id": "INC-1001",
+      "subject": "VPN keeps disconnecting while working from home",
+      "description": "The VPN connects for a few minutes then drops with an error. Normal internet works fine without VPN. I cannot access shared drives and I am blocked from my work.",
+      "requester": "sample-user-1",
+      "channel": "email",
+      "affected_users": 1,
+      "created_at": "2026-12-28T09:00:00+05:30"
+    },
+    {
+      "ticket_id": "INC-1002",
+      "subject": "Locked out - forgot password",
+      "description": "I forgot my password and now my account is locked out. Login failed three times on my laptop.",
+      "requester": "sample-user-2",
+      "channel": "phone",
+      "affected_users": 1,
+      "created_at": "2026-12-28T09:15:00+05:30"
+    },
+    {
+      "ticket_id": "INC-1003",
+      "subject": "Outlook not receiving email",
+      "description": "Outlook shows disconnected since morning and I am not receiving mail. Colleagues are getting email normally.",
+      "requester": "sample-user-3",
+      "channel": "portal",
+      "affected_users": 1,
+      "created_at": "2026-12-28T08:30:00+05:30"
+    },
+    {
+      "ticket_id": "INC-1004",
+      "subject": "Printer paper jam and jobs stuck in print queue",
+      "description": "The office printer has a paper jam and all jobs are stuck in the print queue. No rush, we can use the other printer today.",
+      "requester": "sample-user-4",
+      "channel": "walk-in",
+      "affected_users": 4,
+      "created_at": "2026-12-28T10:00:00+05:30"
+    },
+    {
+      "ticket_id": "INC-1005",
+      "subject": "Laptop is slow and freezing",
+      "description": "My laptop is slow, apps keep not responding and it takes forever to start. Task Manager shows high CPU.",
+      "requester": "sample-user-5",
+      "channel": "chat",
+      "affected_users": 1,
+      "created_at": "2026-12-27T16:00:00+05:30"
+    },
+    {
+      "ticket_id": "INC-1006",
+      "subject": "No internet for the entire office floor - urgent",
+      "description": "Network down for the entire office. All users on this floor have no internet, Wi-Fi and ethernet both fail. This is urgent, nobody can work.",
+      "requester": "sample-user-6",
+      "channel": "phone",
+      "affected_users": 25,
+      "created_at": "2026-12-28T09:45:00+05:30"
+    },
+    {
+      "ticket_id": "INC-1007",
+      "subject": "Suspicious email - I clicked a link",
+      "description": "I received a suspicious email asking me to verify my account and I clicked a link and entered my details. It might be phishing.",
+      "requester": "sample-user-7",
+      "channel": "email",
+      "affected_users": 1,
+      "created_at": "2026-12-28T10:20:00+05:30"
+    },
+    {
+      "ticket_id": "INC-1008",
+      "subject": "Software install request for next week",
+      "description": "Please install the approved PDF editor on my laptop when you get time. No rush, next week is fine.",
+      "requester": "sample-user-8",
+      "channel": "portal",
+      "affected_users": 1,
+      "created_at": "2026-12-28T11:00:00+05:30"
+    }
+  ]
+}
