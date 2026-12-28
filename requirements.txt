@@ -1,0 +1,2 @@
+# No third-party dependencies. Python 3.10+ standard library only.
+# The optional LLM polish step uses urllib from the standard library.
