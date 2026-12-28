@@ -11,6 +11,20 @@ An optional OpenAI-compatible LLM can *polish the draft reply's wording* if the 
 
 > **Honesty note:** This is a portfolio/learning project I built to combine my L1 support experience with Python. It is not a production system from my employer, and every ticket in `examples/` is fictional sample data written for this repo — no employer, customer, or user data is included. The troubleshooting content reflects the kinds of Windows, Microsoft 365, network, VPN, and printer issues I handle as an IT Support Specialist.
 
+## Demo
+
+Real output from running the agent on the fictional sample tickets in `examples/` (regenerate with `python3 docs/generate_demo_assets.py`):
+
+![Animated demo: the agent triaging a phishing ticket, an office-wide outage, and a VPN ticket](docs/demo.gif)
+
+*Animated demo — the same agent, three very different tickets: phishing escalates to Security, an office outage escalates to Network L2 as P1, and a single-user VPN issue stays at L1.*
+
+| Phishing click → P2, escalate to Security | Office outage → P1, escalate to Network L2 | VPN disconnects → P3, handle at L1 |
+| --- | --- | --- |
+| ![Phishing ticket triage: security_incident, P2, escalation to Security Team with preservation checklist](docs/demo-phishing.png) | ![Office outage triage: network_connectivity, P1, escalation to Network L2](docs/demo-outage.png) | ![VPN ticket triage: vpn_connectivity, P3, no escalation, KB-ranked checklist](docs/demo-vpn.png) |
+
+Each run shows the full L1 workflow: intent/category/priority classification, SLA risk, escalation decision with reasons, TF-IDF knowledge-base matches, a diagnostic checklist, intake questions, and a draft user reply that a human reviews before sending.
+
 ## Why I built this
 
 On a busy service desk, the first five minutes of a ticket are repetitive: work out what the issue actually is, set impact/urgency/priority, find the right KB article, ask the standard intake questions, and decide whether it stays at L1 or escalates. Doing that consistently — especially on night shifts and high-volume days — is exactly where a copilot helps, as long as a human stays in control of anything sent to the user or changed on a system.
